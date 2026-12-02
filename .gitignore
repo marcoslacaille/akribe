@@ -8,7 +8,6 @@ coverage/
 .DS_Store
 
 # --- Fora do software: documentação, pesquisa, pitch e prompts ---
-README.md
 docs/
 research/
 pitch/
@@ -16,6 +15,7 @@ assets/
 entregas/
 scripts/publicar_github.*
 *.md
+!README.md
 *.pdf
 *.zip
 *prompt*
