@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="public/brand/akribe-logo.svg" alt="Akribe" width="280">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/brand/akribe-logo-white.svg">
+    <img src="public/brand/akribe-logo.svg" alt="Akribe" width="280">
+  </picture>
 </p>
 
 <p align="center"><strong>IA para segurança de contratos inteligentes.</strong><br>Detecta. Explica. Corrige. Reverifica.</p>
