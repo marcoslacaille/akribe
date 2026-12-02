@@ -1,0 +1,29 @@
+# --- Dependências e build ---
+node_modules/
+dist/
+public/solc/soljson.js
+coverage/
+.vite/
+*.log
+.DS_Store
+
+# --- Fora do software: documentação, pesquisa, pitch e prompts ---
+README.md
+docs/
+research/
+pitch/
+assets/
+entregas/
+scripts/publicar_github.*
+*.md
+*.pdf
+*.zip
+*prompt*
+*PROMPT*
+
+# --- Ferramentas locais ---
+.claude/
+.vscode/
+.idea/
+.env
+.env.*
